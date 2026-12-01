@@ -1,0 +1,6 @@
+{
+  "name": "GritBit",
+  "description": "GritBit precision audio mastering console and 1,850+ studio effects processor with ITU loudness metering, parametric EQ, M/S stereo imaging, bus compression, and 24-bit WAV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
